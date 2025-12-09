@@ -1,0 +1,44 @@
+*{margin: 0;
+padding: 0;}
+.center{background-color: blue;
+color: yellow;
+text-align: center;}
+.para-contenar p {margin: 2%;}
+.image1{background-image: url(../image/banner1.jpg);
+height: 125px;
+background-size: cover;
+width: 190px;
+margin: 2% auto;
+}
+.image2{background-image: url(../image/banner2.jpg);
+height: 125px;
+background-size: cover;
+width: 190px;
+margin: 2% auto;
+}
+
+
+
+@media(min-width: 700px){
+    .para-contenar{display: flex;}
+    .p2{display: none;}
+    .all-image{display: flex;
+        width: 650px;
+    margin: 0 auto;}
+
+    .image2{background-image: url(../image/banner3.jpg);}
+}
+
+
+
+@media(min-width:1000px){
+    .p2 {
+        display:block;}
+        .para-contenar p{background-color: green;
+            color: white;
+        }
+        .all-image{
+            width: 950px;
+        }
+
+};
